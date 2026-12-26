@@ -144,6 +144,10 @@ python viz.py --root_path /path/to/DSERT-RoLL \
 
 Output images are saved as `{session_folder}/{out_subdir}/frame_XXXX.jpg`.
 
+## License
+
+The DSERT-RoLL dataset and the code in this repository are released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). They are for research purposes only; commercial use is not permitted.
+
 ## Citation
 
 If you use this work, please cite:
